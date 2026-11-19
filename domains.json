@@ -148,16 +148,6 @@
     "messenger_url": "https://www.ladi.page",
     "telegram_url": "https://www.ladi.page"
   },
-  "gg8pro.live": {
-    "main_url": "https://gg8826.com/?id=384466779",
-    "messenger_url": "https://gg8826.com/?id=384466779",
-    "telegram_url": "https://gg8826.com/?id=384466779"
-  },
-  "www.gg8pro.live": {
-    "main_url": "https://gg8826.com/?id=384466779",
-    "messenger_url": "https://gg8826.com/?id=384466779",
-    "telegram_url": "https://gg8826.com/?id=384466779"
-  },
   "88uae.net": {
     "main_url": "https://www.gg8845.com/?id=363196886",
     "messenger_url": "https://www.gg8845.com/?id=363196886",
@@ -371,5 +361,15 @@
     "main_url": "https://www.gg8842.com/?id=329759007",
     "messenger_url": "https://www.gg8842.com/?id=329759007",
     "telegram_url": "https://www.gg8842.com/?id=329759007"
+  },
+  "gg8pro.live": {
+    "main_url": "https://gg8846.com/?id=710828579",
+    "messenger_url": "https://gg8846.com/?id=710828579",
+    "telegram_url": "https://gg8846.com/?id=710828579"
+  },
+  "www.gg8pro.live": {
+    "main_url": "https://gg8846.com/?id=710828579",
+    "messenger_url": "https://gg8846.com/?id=710828579",
+    "telegram_url": "https://gg8846.com/?id=710828579"
   }
 }
